@@ -170,7 +170,7 @@ def solve_one(N, givens, ineqs):
             if not found:
                 return True
 
-    def search(dom):
+    def search(dom, propagate=propagate):
         best = -1
         bestc = 99
         bestd = 0
