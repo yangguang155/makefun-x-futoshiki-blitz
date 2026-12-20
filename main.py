@@ -221,6 +221,7 @@ def solve_batch(data):
 
 
 def main():
+    sys.setrecursionlimit(10000)
     inputs = sorted(glob.glob('/input/*.in'))
     if inputs:
         with open(inputs[0], 'r', encoding='utf-8') as f:
